@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #f8f9fa;
+            color: #212529 ;
+        }
+        #darkmode:checked~.page{
+            background-color: #212529;
+            color: #f8f9fa;
+
+        }
+        
+        
+    </style>
+    
+</head>
+<body >
+    
+    <input  type="checkbox" id="darkmode" hidden>
+    <label  for="darkmode" class="btn btn-outline-secondary m-3"> التحويل بين ( أسود / ابيض ) </label>
+
+    <div class="page d-flex justify-content-center align-items-center vh-100 " >
+        <div class="card p-4 shadow " style="width: 350px; ">
+            <h3 class="text-center mb-4 text-primary">تسجيل الدخول</h3>
+            <form action="profile.html" method="get">
+                <div class="mb-3">
+                    <label for="username" class="form-label" >:الأسم</label>
+                    <input type="text" class="form-control" id="username" placeholder="اكتب اسمك هنا" required minlength="3" > 
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">:كلمة المرور </label>
+                    <input type="password" class="form-control" id="username" placeholder="كلمة المرور" required maxlength="8" minlength="4">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">:البريد الألكتروني</label>
+                    <input type="email" class="form-control" id="email" placeholder="البريد الالكتروني" required>
+                </div>
+                <div class="form-check-mb-3">
+                    <input type="checkbox" class="form-check-input" id="remember" >
+                    <label for="remember" class="form-check-label">تذكرني </label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
